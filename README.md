@@ -95,8 +95,6 @@ The database includes 34 tables with 26 foreign key links:
 
 Primary, foreign and composite keys were used to keep a track of relationships between the biological objects and to maintain referential integrity and reduce data duplication.
 
-The diagram shows the relationships between all the 24 relational tables. Also, it doesn't provide information about staging and reference tables as it makes a diagram more readable.
-
 ### 3. Database Files
 
 - Group15_Build.sql: It creates the database schema, tables, keys and relationships, and populates the relational tables using staging data. |
