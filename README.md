@@ -496,7 +496,7 @@ The main variables include:
   
 # Visualisation 1 – Phenotype (Manhattan Plot)
   
-This visualisation displays phenotype statistical scores for a selected knockout gene.
+This visualisation displays phenotype statistical scores for selected knockout gene.
 
 - X-axis: Phenotype procedures.
 - Y-axis: −log10(p-value).
