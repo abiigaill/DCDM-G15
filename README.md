@@ -213,7 +213,7 @@ In the gene-specific queries, GROUP_CONCAT was used to combine multiple associat
 
 Six groups of parameters were defined to classify phenotypic measurements carried out in the IMPC in biologically meaningful categories.
 
-In addition to the three compulsory categories (Weight, Images and Brain), Cardiovascular, Hematology, and Metabolism were selected to expand coverage across a wide spectrum of phenotypes.
+In addition to the three compulsory categories (Weight, Images and Brain), Cardiovascular, Haematology, and Metabolism were selected to expand coverage across a wide spectrum of phenotypes.
 
 ParameterGroup and ParameterGroupMember were created to capture the many-to-many relationship between parameters and the categories to which they belong.
 
