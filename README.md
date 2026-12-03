@@ -122,7 +122,7 @@ The staging tables contain:
 - Chromosome 1 transcript & exon data
 - Original experimental CSV files
 
-The cleaned analysis dataset contains 28,685 records, while the uncleaned and quality control analysis each have 28,758 recods.
+The cleaned analysis dataset contains 28,685 records, while the uncleaned and quality control analysis each have 28,758 records.
 
 These datasets were stored separetely to protect the data before and after cleaning and allowing us to compare between original and processed. 
 
