@@ -233,7 +233,7 @@ The final parameter categories are as follows:
 
 Parameters were classified using SQL regular expressions to identify relevant keywords in parameter names. For the Images group, parameter identifiers containing XRY or DXA were also considered.
 
-In total, there were 482 memberships of parameters to groups from the set of 455 unique parameters. Parameters were allowed to be in multiple groups as it was deemed biologically meaningful for them to be a member of multiple groups simultaneously.
+In total, there were 482 memberships of parameters to groups from the set of 455 unique parameters. Parameters were allowed to be in multiple groups if it was deemed biologically meaningful for them to be a member of multiple groups simultaneously.
 
 The rest of the 1,959 experimental parameters were retained in the data, not given any group and therefore not forced into a potentially incorrect categorization.
 
