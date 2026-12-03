@@ -496,7 +496,7 @@ The main variables include:
   
 # Visualisation 1 – Phenotype (Manhattan Plot)
   
-This visualisation displays phenotype statistical scores for selected knockout gene.
+This visualisation displays all phenotype statistical scores for a particular knockout mouse.
 
 - X-axis: Phenotype procedures.
 - Y-axis: −log10(p-value).
@@ -508,7 +508,7 @@ Users can filter results by gene, allele, strain, life stage, procedure and sign
 
 # Visualisation 2 – Gene (Lollipop Plot)
 
-This visualisation compares knockout mice for a selected phenotype.
+This visualisation compares all knockout mice for a selected phenotype.
 
 - X-axis: −log10(p-value).
 - Y-axis: Knockout mouse genotypes.
@@ -521,7 +521,7 @@ Genes are ranked according to their minimum p-values for the selected phenotype.
 
 # Visualisation 3 – Gene Clustering (Heatmap)
 
-This visualisation identifies groups of genes with similar phenotype p-value patterns.
+This visualisation identifies clusters of genes with similar phenotype p-value patterns.
 
 - X-axis: Gene symbols.
 - Y-axis: Phenotype parameters.
@@ -553,7 +553,7 @@ The clustering process includes the following steps:
 5. Divide the gene dendrogram into a maximum of four clusters.
 6. Display the results using a clustered heatmap.
 
-A minimum of two shared valid phenotype observations is required to calculate a pairwise distance. Missing p-values are not imputed.
+A minimum of two shared valid phenotype observations is required to calculate a pairwise distance. Missing p-values are not inputed.
 
 # 6. Software and R Packages
 
