@@ -494,7 +494,7 @@ The main variables include:
   
 # 4. Dashboard Features
   
-# Visualisation 1 – Gene (Manhattan Plot)
+# Visualisation 1 – Phenotype (Manhattan Plot)
   
 This visualisation displays phenotype statistical scores for a selected knockout gene.
 
@@ -506,7 +506,7 @@ This visualisation displays phenotype statistical scores for a selected knockout
 
 Users can filter results by gene, allele, strain, life stage, procedure and significance threshold.
 
-# Visualisation 2 – Phenotype (Lollipop Plot)
+# Visualisation 2 – Gene (Lollipop Plot)
 
 This visualisation compares knockout mice for a selected phenotype.
 
